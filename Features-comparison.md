@@ -16,8 +16,8 @@
 |[Organizze](https://www.organizze.com.br/)||||||||||||||||||| <!-- Gabriel -->
 |[Paisa](https://paisa.fyi)||||||||||||||||||| <!-- Aran -->
 |[Quicken](https://www.quicken.com)||||||||||||||||||| <!-- Gabriel -->
-|[YNAB](https://www.ynab.com)|✅|||||||||||||||💸||| <!-- Aran -->
 |[Wallet Way](https://walletway.app)|❌|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩||❌|🤑|
+|[YNAB](https://www.ynab.com)|✅|||||||||||||||💸||| <!-- Aran -->
 
 🤖 - Android-only
 
