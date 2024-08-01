@@ -1,6 +1,6 @@
-|App|Loan tracker|Personal quiz|Goal/life planner|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Mobile app|Demo|Selfhost|Paid|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Zaimu|✅|🤔|❌|⌛|⌛|✅|✅|✅|⌛|🤔|✅|<div title="Integrated with accounts">✅</div>|✅|🤔|⌛|✅|⌛|⌛|⌛|💸|
+|App|Budget summary (income vs expenses)|Total saved|Average savings over time|Average spending over time|Graphs|Loan tracker|Personal quiz|Goal/life planner|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Mobile app|Demo|Selfhost|Paid|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Zaimu|⌛|⌛|⌛|⌛|✅|🤔|✅|❌|⌛|⌛|✅|✅|✅|⌛|🤔|✅|<div title="Integrated with accounts">✅</div>|✅|🤔|⌛|✅|⌛|⌛|⌛|💸|
 |[Actual Budget](https://actualbudget.com)| <!-- Breno -->
 |[BetterSpend](https://apps.apple.com/app/id6483939011)|||||||||||||||||🍎|||| <!-- Lucas -->
 |[BudgetBee](https://budgetbee.github.io/budgetbee)| <!-- Breno -->
@@ -16,8 +16,8 @@
 |[Organizze](https://www.organizze.com.br/)| <!-- Gabriel -->
 |[Paisa](https://paisa.fyi)| <!-- Aran -->
 |[Quicken](https://www.quicken.com)| <!-- Gabriel -->
-|[Wallet Way](https://walletway.app)|❌|❌|❌|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩||❌|🤑|
-|[YNAB](https://www.ynab.com)|✅|✅|✅||||||||✅|✅|✅||🇺🇸|✅||💸||| <!-- Aran -->
+|[Wallet Way](https://walletway.app)|❌|❌|❌|❌|❌|❌|❌|❌|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩||❌|🤑|
+|[YNAB](https://www.ynab.com)|✅|✅|❌|✅|✅|✅|✅|✅|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|🇺🇸|✅|✅|💸|❌|✅|
 
 🤖 - Android-only
 
