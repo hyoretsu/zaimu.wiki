@@ -1,23 +1,23 @@
-|App|Budget summary (income vs expenses)|Total saved|Average savings over time|Average spending over time|Graphs|Loan tracker|Personal quiz|Goal/life planner|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Mobile app|Demo|Selfhost|Paid|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Zaimu|⌛|⌛|⌛|⌛|✅|🤔|✅|❌|⌛|⌛|✅|✅|✅|⌛|🤔|✅|<div title="Integrated with accounts">✅</div>|✅|🤔|⌛|✅|⌛|⌛|⌛|💸|
+|App|Account reconciliation|Budget over/under|Budget summary (income vs expenses)|Total saved|Average savings over time|Average spending over time|Graphs|Loan tracker|Personal quiz|Goal/life planner|Periodic budgeting|Budgeting types (fixed/rollover)|Current month's expenses/savings|Current month's income left to receive|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Website|Mobile app|Desktop app|Demo|Selfhost|Paid|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Zaimu|🤔|⌛|⌛|⌛|⌛|⌛|✅|🤔|✅|❌|⌛|⌛|✅|✅|✅|✅|⌛|🤔|✅|<div title="Integrated with accounts">✅</div>|✅|🤔|⌛|✅|✅|⌛|🤔|⌛|✅|💸|
 |[Actual Budget](https://actualbudget.com)| <!-- Breno -->
-|[BetterSpend](https://apps.apple.com/app/id6483939011)|||||||||||||||||🍎|||| <!-- Lucas -->
+|[BetterSpend](https://apps.apple.com/app/id6483939011)||||||||||||||||||||||||||🍎||||| <!-- Lucas -->
 |[BudgetBee](https://budgetbee.github.io/budgetbee)| <!-- Breno -->
-|[Dime](https://apps.apple.com/br/app/id1635280255)|||||||||||||||||🍎|||| <!-- Lucas -->
-|[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)|||||||||||||||||🤖|||| <!-- Gabriel -->
-|[Firefly III](https://firefly-iii.org)| <!-- Aran -->
+|[Dime](https://apps.apple.com/br/app/id1635280255)||||||||||||||||||||||||||🍎||||| <!-- Lucas -->
+|[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)||||||||||||||||||||||||||🤖||||| <!-- Gabriel -->
+|[Firefly III](https://firefly-iii.org)|✅|✅|✅|❓|<div title="Not average as in monthly, but it shows it in a graph.">✅</div>|<div title="Not quite.">🤔</div>|✅|✅|❌|✅|✅|<div title="Sort of, but it isn't straightforward.">🤔</div>|✅|❌|<div title="Not directly, you have to change the time period to the next month.">😬</div>|✅|✅|✅|✅|❌|<div title="Divides them into Asset, Expense, Revenue and Liabilities.">😬</div>|❌|🌐|✅|✅|🤩|❌|✅|✅|🤑|
 |[GnuCash](https://www.gnucash.org)| <!-- Aran -->
 |[Kamunity](https://www.kamunity.io)| <!-- Breno -->
 |[KMyMoney](https://kmymoney.org)| <!-- Breno -->
 |[Maybe](https://maybe.co/)| <!-- Aran -->
-|[Minhas Finanças](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)|||||||||||||||||🤖|||| <!-- Gabriel -->
+|[Minhas Finanças](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)||||||||||||||||||||||||||🤖|||| <!-- Gabriel -->
 |[Moneymio](https://moneymio.com.br)| <!-- Breno -->
 |[Organizze](https://www.organizze.com.br/)| <!-- Gabriel -->
 |[Paisa](https://paisa.fyi)| <!-- Aran -->
 |[Quicken](https://www.quicken.com)| <!-- Gabriel -->
-|[Wallet Way](https://walletway.app)|❌|❌|❌|❌|❌|❌|❌|❌|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩||❌|🤑|
-|[YNAB](https://www.ynab.com)|✅|✅|❌|✅|✅|✅|✅|✅|✅|✅|✅|❌|✅|❌|✅|✅|✅|✅|❌|🇺🇸|✅|✅|💸|❌|✅|
+|[Wallet Way](https://walletway.app)|❌|❓|❌|❌|❌|❌|❌|❌|❌|❌|✅|✅|✅|❌|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|✅|🤩|❌|🤑|❌|🤑|
+|[YNAB](https://www.ynab.com)|❌|✅|✅|✅|❌|✅|✅|✅|✅|✅|✅|✅|✅|❌|❌|✅|❌|✅|✅|✅|✅|❌|🇺🇸|✅|✅|✅|❌|💸|❌|✅|
 
 🤖 - Android-only
 
