@@ -1,6 +1,6 @@
-|App|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Track transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Cloud backup|Mobile app|Selfhost|Paid|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Zaimu||||||||||||||💸|
+|App|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Cloud backup|Mobile app|Selfhost|Paid|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Zaimu|⌛|⌛|✅|✅|✅|⌛|❓|✅|<div title="Integrated with accounts">✅</div>|✅|❓|✅|⌛|⌛|💸|
 |[Actual Budget](https://actualbudget.com)|
 |[BetterSpend](https://apps.apple.com/app/id6483939011)|
 |[BudgetBee](https://budgetbee.github.io/budgetbee)|
@@ -17,7 +17,7 @@
 |[Paisa](https://paisa.fyi)|
 |[Quicken](https://www.quicken.com)|
 |[YNAB](https://www.ynab.com)|
-|[Wallet Way](https://walletway.app)|✅|✅|✅|⌛|✅|✅|✅|<i title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</i>|😬|✅|✅|🤩|❌|🤑|
+|[Wallet Way](https://walletway.app)|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|✅|🤩|❌|🤑|
 
 😬 - Complicated
 
