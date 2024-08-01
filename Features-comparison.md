@@ -7,7 +7,7 @@
 |[Dime](https://apps.apple.com/br/app/id1635280255)||||||||||||||||||||||||||🍎||||| <!-- Lucas -->
 |[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)||||||||||||||||||||||||||🤖||||| <!-- Gabriel -->
 |[Firefly III](https://firefly-iii.org)|✅|✅|✅|❓|<div title="Not average as in monthly, but it shows it in a graph.">✅</div>|<div title="Not quite.">🤔</div>|✅|✅|❌|✅|✅|<div title="Sort of, but it isn't straightforward.">🤔</div>|✅|❌|<div title="Not directly, you have to change the time period to the next month.">😬</div>|✅|✅|✅|✅|❌|<div title="Divides them into Asset, Expense, Revenue and Liabilities.">😬</div>|❌|🌐|✅|✅|🤩|❌|✅|✅|🤑|
-|[GnuCash](https://www.gnucash.org)||||||||||||||||||||||||❌|❌|❌|✅|❌|<div title="It runs locally, so technically a yes.">🤔</div>|🤑|
+|[GnuCash](https://www.gnucash.org)|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❓|❌|❌|❌|✅|❌|<div title="It runs locally, so technically a yes.">🤔</div>|🤑|
 |[Kamunity](https://www.kamunity.io)| <!-- Breno -->
 |[KMyMoney](https://kmymoney.org)| <!-- Breno -->
 |[Maybe](https://maybe.co/)| <!-- Aran -->
