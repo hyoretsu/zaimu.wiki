@@ -5,13 +5,13 @@
 |[BetterSpend](https://apps.apple.com/app/id6483939011)|
 |[BudgetBee](https://budgetbee.github.io/budgetbee)|
 |[Dime](https://apps.apple.com/br/app/id1635280255)|
-|[Financeiro: Finanças pessoais](https://play.google.com/store/apps/details?id=com.financeiro.app)|
+|[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)|
 |[Firefly III](https://firefly-iii.org)|
 |[GnuCash](https://www.gnucash.org)|
 |[Kamunity](https://www.kamunity.io)|
 |[KMyMoney](https://kmymoney.org)|
 |[Maybe](https://maybe.co/)|
-|[Minhas Finanças - Despesas](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)|
+|[Minhas Finanças](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)|
 |[Moneymio](https://moneymio.com.br)|
 |[Organizze](https://www.organizze.com.br/)|
 |[Paisa](https://paisa.fyi)|
