@@ -1,23 +1,23 @@
-|App|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Mobile app|Selfhost|Paid|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Zaimu|⌛|⌛|✅|✅|✅|⌛|❓|✅|<div title="Integrated with accounts">✅</div>|✅|❓|🌐|✅|⌛|⌛|💸|
-|[Actual Budget](https://actualbudget.com)||||||||||||||||| <!-- Breno -->
-|[BetterSpend](https://apps.apple.com/app/id6483939011)||||||||||||||🍎||| <!-- Lucas -->
-|[BudgetBee](https://budgetbee.github.io/budgetbee)||||||||||||||||| <!-- Breno -->
-|[Dime](https://apps.apple.com/br/app/id1635280255)||||||||||||||🍎||| <!-- Lucas -->
-|[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)||||||||||||||🤖||| <!-- Gabriel -->
-|[Firefly III](https://firefly-iii.org)||||||||||||||||| <!-- Aran -->
-|[GnuCash](https://www.gnucash.org)||||||||||||||||| <!-- Aran -->
-|[Kamunity](https://www.kamunity.io)||||||||||||||||| <!-- Breno -->
-|[KMyMoney](https://kmymoney.org)||||||||||||||||| <!-- Breno -->
-|[Maybe](https://maybe.co/)||||||||||||||||| <!-- Aran -->
-|[Minhas Finanças](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)||||||||||||||🤖||| <!-- Gabriel -->
-|[Moneymio](https://moneymio.com.br)||||||||||||||||| <!-- Breno -->
-|[Organizze](https://www.organizze.com.br/)||||||||||||||||| <!-- Gabriel -->
-|[Paisa](https://paisa.fyi)||||||||||||||||| <!-- Aran -->
-|[Quicken](https://www.quicken.com)||||||||||||||||| <!-- Gabriel -->
-|[YNAB](https://www.ynab.com)||||||||||||||||| <!-- Aran -->
-|[Wallet Way](https://walletway.app)|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩|❌|🤑|
+|App|Periodic budgeting|Budgeting types (fixed/rollover)|Track current month's expenses/income|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Mobile app|Demo|Selfhost|Paid|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Zaimu|⌛|⌛|✅|✅|✅|⌛|❓|✅|<div title="Integrated with accounts">✅</div>|✅|❓|⌛|✅|⌛|⌛|⌛|💸|
+|[Actual Budget](https://actualbudget.com)|||||||||||||||||| <!-- Breno -->
+|[BetterSpend](https://apps.apple.com/app/id6483939011)||||||||||||||🍎|||| <!-- Lucas -->
+|[BudgetBee](https://budgetbee.github.io/budgetbee)|||||||||||||||||| <!-- Breno -->
+|[Dime](https://apps.apple.com/br/app/id1635280255)||||||||||||||🍎|||| <!-- Lucas -->
+|[Financeiro](https://play.google.com/store/apps/details?id=com.financeiro.app)||||||||||||||🤖|||| <!-- Gabriel -->
+|[Firefly III](https://firefly-iii.org)|||||||||||||||||| <!-- Aran -->
+|[GnuCash](https://www.gnucash.org)|||||||||||||||||| <!-- Aran -->
+|[Kamunity](https://www.kamunity.io)|||||||||||||||||| <!-- Breno -->
+|[KMyMoney](https://kmymoney.org)|||||||||||||||||| <!-- Breno -->
+|[Maybe](https://maybe.co/)|||||||||||||||||| <!-- Aran -->
+|[Minhas Finanças](https://play.google.com/store/apps/details?id=cicero.minhasfinancas)||||||||||||||🤖|||| <!-- Gabriel -->
+|[Moneymio](https://moneymio.com.br)|||||||||||||||||| <!-- Breno -->
+|[Organizze](https://www.organizze.com.br/)|||||||||||||||||| <!-- Gabriel -->
+|[Paisa](https://paisa.fyi)|||||||||||||||||| <!-- Aran -->
+|[Quicken](https://www.quicken.com)|||||||||||||||||| <!-- Gabriel -->
+|[YNAB](https://www.ynab.com)|||||||||||||||||| <!-- Aran -->
+|[Wallet Way](https://walletway.app)|✅|✅|✅|❌|⌛|✅|✅|✅|<div title="Optionally asks for your credit card's number and CVC. Shouldn't be dangerous, but it's definitely sus.">⚠️</div>|😬|✅|🇺🇸|✅|🤩||❌|🤑|
 
 🤖 - Android-only
 
