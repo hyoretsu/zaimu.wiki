@@ -1,4 +1,5 @@
 Cálculo de risco de carteira e ativos
+Qual vale mais a pena, comprar a vista ou parcelar
 
 |App|Receipt attachment|Multiple currencies|App lock|Account reconciliation|Budget over/under|Budget summary (income vs expenses)|Total saved|Average savings over time|Average spending over time|Graphs|Loan tracker|Personal quiz|Goal/life planner|Periodic budgeting|Budgeting types (fixed/rollover)|Current month's cash flow|Current month's income left to receive|Preview next month's expenses/income|Transactions|Recurrent transactions|Track your net worth|Categories|Credit card|Bank accounts|Lending|Language|Cloud backup|Website|Mobile app|Desktop app|Demo|Selfhost|Paid|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
