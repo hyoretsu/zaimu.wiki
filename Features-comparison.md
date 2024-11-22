@@ -72,6 +72,8 @@ Qual vale mais a pena, comprar a vista ou parcelar
 
 🍎 - iOS-only
 
+🤡 - Laughable
+
 🤔 - Maybe
 
 ❌ - Missing
